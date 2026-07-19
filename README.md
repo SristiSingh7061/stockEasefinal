@@ -25,8 +25,7 @@ TyreFlow is a full-stack inventory and order management system built for tyre di
 - Tailwind CSS
 - Custom SVG data visualizations
 
-## 📌 Key Highlights (for recruiters/reviewers)
-
+## 📌 Key Highlights
 - Real business logic: transactional stock deduction on delivery, not just static CRUD
 - Multi-godown architecture — models a real distribution business, not a toy schema
 - Custom-built dashboard visualizations (SVG) instead of a plug-and-play chart library
