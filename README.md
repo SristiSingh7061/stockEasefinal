@@ -45,10 +45,10 @@ TyreFlow is a full-stack inventory and order management system designed for tyre
 
 Follow these steps to run the project locally.
 
-# Install dependencies
+## Install dependencies
 npm install
 
-# Start the development server
+## Start the development server
 npm run dev
 
 ## 🌐 Local Development URL: http://localhost:5174
